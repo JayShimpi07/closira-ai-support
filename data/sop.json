@@ -1,0 +1,93 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "tagline": "Where Beauty Blooms Naturally",
+  "hours": "Mon–Sat, 9 am–7 pm",
+  "location": "123 Bloom Street, London, W1K 3AB",
+  "contact": {
+    "phone": "+44 20 7946 0958",
+    "email": "hello@bloomaesthetics.co.uk",
+    "whatsapp": "+44 7700 900123",
+    "website": "https://bloomaesthetics.co.uk"
+  },
+  "services": {
+    "Botox": {
+      "price": "from £200",
+      "description": "Anti-wrinkle injections to smooth fine lines and wrinkles. Performed by qualified practitioners.",
+      "duration": "30 minutes",
+      "aftercare": "Avoid touching the treated area for 4 hours. No strenuous exercise for 24 hours."
+    },
+    "Dermal Fillers": {
+      "price": "from £250",
+      "description": "Hyaluronic acid fillers to restore volume and enhance facial contours.",
+      "duration": "45 minutes",
+      "aftercare": "Mild swelling is normal. Avoid extreme heat for 48 hours."
+    },
+    "Consultations": {
+      "price": "Free",
+      "description": "A complimentary 20-minute consultation to discuss your goals and create a personalised treatment plan.",
+      "duration": "20 minutes",
+      "aftercare": null
+    },
+    "Chemical Peels": {
+      "price": "from £120",
+      "description": "Medical-grade peels to improve skin texture, tone, and radiance.",
+      "duration": "30 minutes",
+      "aftercare": "Apply SPF 50 daily for at least two weeks post-treatment."
+    },
+    "Microneedling": {
+      "price": "from £180",
+      "description": "Collagen-stimulating treatment using fine needles to rejuvenate the skin.",
+      "duration": "60 minutes",
+      "aftercare": "Avoid makeup for 24 hours. Keep skin hydrated."
+    }
+  },
+  "booking": {
+    "methods": ["WhatsApp", "Website", "Phone"],
+    "instructions": "Book via WhatsApp at +44 7700 900123, through our website at bloomaesthetics.co.uk, or call us on +44 20 7946 0958.",
+    "deposit": "A £50 deposit is required for treatments over £200.",
+    "first_visit": "Please arrive 10 minutes early for your first appointment to complete a brief medical questionnaire."
+  },
+  "cancellation_policy": "We require at least 24 hours' notice for cancellations. Late cancellations or no-shows may be charged a £50 fee.",
+  "payment_methods": ["Cash", "Card", "Bank Transfer"],
+  "practitioners": [
+    {
+      "name": "Dr. Sarah Mitchell",
+      "role": "Lead Aesthetic Practitioner",
+      "qualifications": "MBBS, Level 7 Diploma in Aesthetic Medicine"
+    },
+    {
+      "name": "Emma Clarke",
+      "role": "Aesthetic Nurse",
+      "qualifications": "RGN, Aesthetic Nursing Certificate"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the consultation really free?",
+      "answer": "Yes, all initial consultations are completely free with no obligation."
+    },
+    {
+      "question": "Do you offer payment plans?",
+      "answer": "Yes, we offer interest-free payment plans for treatments over £300. Please ask during your consultation."
+    },
+    {
+      "question": "Is there parking available?",
+      "answer": "Yes, there is a pay-and-display car park directly behind our clinic on Bloom Lane."
+    },
+    {
+      "question": "What age do I need to be?",
+      "answer": "All clients must be 18 years or older for aesthetic treatments."
+    }
+  ],
+  "escalation_rules": [
+    "complaint",
+    "medical question",
+    "pricing negotiation",
+    "more than 2 unanswered questions",
+    "explicit request for human agent",
+    "safety concern",
+    "adverse reaction report",
+    "legal inquiry"
+  ],
+  "safety_disclaimer": "All treatments are performed by qualified, insured practitioners. Individual results may vary. A patch test may be required before certain treatments."
+}

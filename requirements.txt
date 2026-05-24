@@ -1,0 +1,6 @@
+google-generativeai
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+colorama>=0.4.6
+tenacity>=8.2.0
+rich
