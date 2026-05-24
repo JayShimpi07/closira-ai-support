@@ -211,9 +211,9 @@ You'll see the Bloom Aesthetics welcome screen:
 ```
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
-║        🌸  CLOSIRA AI SUPPORT  —  Bloom Aesthetics Clinic    ║
+║        🌸  CLOSIRA AI SUPPORT  —  Bloom Aesthetics Clinic   ║
 ║                                                              ║
-║        Intelligent Customer Support Workflow Engine           ║
+║        Intelligent Customer Support Workflow Engine          ║
 ║        Powered by GPT-4 · SOP-Grounded · Safe & Reliable     ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
